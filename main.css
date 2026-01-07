@@ -1,0 +1,922 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+body.active{
+    color: white;
+    background-color: #000000;
+}
+nav .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+.logo{
+    display: block;
+    width: 121px;
+    height: 78px;
+}
+.logo img{
+    width: 60px;
+}
+.logo h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+body.active .links a{
+color: white;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+}
+.links a{
+    text-decoration: none;
+    color: #191919;
+    font-size: 18px;
+    font-weight: 400;
+
+}
+header{
+    background: linear-gradient(180deg, rgba(245, 71, 72, 0.06) 0%, rgba(245, 71, 72, 0) 100%);
+   
+}
+.btns{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: start;
+}
+.btns button:nth-child(1){
+    background-color: #F54748;
+    width: 162px;
+    height: 45px;
+    color: white;
+    border-radius: 16px;
+    border: none;
+}
+.btns button:nth-child(2){
+   
+    width: 120px;
+    height: 45px;
+    border: none;
+    color: white;
+    border-radius: 16px;
+    background-color: aqua;
+}
+.displaynone{
+    display: none;
+}
+.hero .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.hero_left{
+    width: 45%;
+}
+.trust button{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 150px;
+    height: 28px ;
+    background-color:  #f547478a;
+    color: #191919;
+    font-size: 14px;
+    border: none;
+    border-radius: 20px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+.trust button p{
+    background-color: #F54748;
+    border-radius: 50px;
+   display: flex;
+   width: 25px;
+   align-items: center;
+   height: 24px;
+   
+}
+body.active  .herobtns button{
+    color: white;
+}
+.trust button p i{
+ color: #FDC55E;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.hero_left h1{
+    font-size: 58px;
+    font-weight: 900;
+    color: #2E2E2E;
+    margin-bottom: 10px;
+}
+.hero_left h1 .zangori{
+    color: #F54748;
+}
+.hero_left h1 .yellow{
+    color: #FDC55E;
+}
+body.active .btnmodal{
+    color: white;
+    background-color: #000000;
+}
+.hero_left .message{
+    font-size: 24px;
+    font-weight: 400;
+    color: #191919;
+    width: 450px;
+    line-height: 100%;
+}
+body.active .trust button {
+    color: white;
+}
+body.active .hero_left h1{
+    color: white;
+}
+body.active .servise_right h1{
+    color: white;
+}
+
+body.active .servise_right p{
+    color: white;
+}
+
+body.active .love h1{
+    color: white;
+} 
+body.active .downlandleft h1{
+    color: white;
+}
+body.active .loveboxs p{
+    color: white;
+}
+
+body.active .downlandleft p{
+    color: white;
+} 
+body.active .inkineboxs .Company h3 {
+    color: white;
+}
+body.active .iphone .inlines .tepas{
+    color: #000000;
+}
+body.active .iphone .inlines .pass{
+    color: #000000;
+}
+body.active .iphone{
+    background-color: white;
+   
+} 
+body.active .iphone i{
+    color: #000000;
+} 
+body.active  .android{
+    background-color: white;
+    color: #000000;
+}
+body.active .btnsdownland .android .inline p {
+    color: #000000;
+}
+ body.active  .lock1{
+    color: #000000;
+ }
+body.active .great input{
+    background-color: #686d7700;
+    
+}
+body.active .inkineboxs .Aboutus h3  {
+    color: white;
+}
+body.active .Foodhut p{color: white;} 
+.btnmodal{
+    width: 150px;
+    font-size: 32px;
+   font-weight: 500;
+   margin-top: 30px;
+   border-radius: 30px;
+}
+body.active .offer .offercards .offerbox p{
+    color: white;
+   }
+body.active .message{
+    color: white;
+}
+
+ body.active .offer p{
+    color: white;
+ }
+.serch {
+    width: 471px;
+    height: 54px;
+    border-radius: 100px;
+    border: 0.5px solid #191919;
+    color: #000000;
+    justify-content: space-between;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+padding: 20px ;
+font-size: 18px;
+font-weight: 400;
+margin-top: 30px;
+}
+.searching{
+    width: 45%;
+}
+.yellowsearch{
+    justify-content: center;
+    background-color: #FDC55E;
+     width: 50px;
+     height: 50px;
+     display: flex;
+     align-items: center;
+     text-align: center;
+     color: white;
+     border-radius: 50%;
+}
+.serch .blackicon i{
+    color: #191919;
+}
+.herobtns{
+    display: flex;
+    justify-content: start;
+    gap: 30px;
+    margin-top: 40px;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 400;
+
+}
+.herobtns button:nth-child(1){
+    width: 162px;
+    height: 45px;
+    background-color: #F54748;
+    color: #FFFFFF;
+    border-radius: 20px;
+    border: none;
+}
+.herobtns button:nth-child(2) {
+    width: 162px;
+    height: 45px;
+    color: #686D77;;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 20px;
+    border: none;
+    background: transparent;
+}
+.herobtns button:nth-child(2) i{
+    color: red;
+
+}
+.hero_right{
+    width: 45%;
+}
+.hero_right img{
+    width: 100%;
+}
+.modal{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    transform: scale(0);
+    color: #0C0D10;
+    background-color: rgba(0, 0, 0, 0.181);
+}
+.modal.active{
+    transform: scale(1);
+}
+.modal .form{
+    width: 60%;
+    background-color: white;
+    margin: 0 auto;
+}
+.offer .container{
+   padding: 0px 0px;
+}
+.offer .container h1{
+font-size: 48px;
+font-family: 700;
+text-align: center;
+margin: 20px 0px;
+}
+.offer .container h1 span{
+color:#F54748;
+}
+.offer p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #191919;
+    text-align: center;
+    width: 750px;
+    margin: 10px auto;
+    
+}
+.offercards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+gap: 30px;
+}
+
+.offer .offercards .offerbox{
+ background: linear-gradient(179.69deg, rgba(255, 255, 255, 0) -31.53%, #F54748 303.75%);
+   width: 22%;
+   height: 455px;
+   text-align: center;
+  padding: 30px 0px;
+  margin: 30px 0px;
+  border-radius: 20px;
+}
+ 
+ 
+ .offerbox .mainimg{
+    width: 253px;
+    height: 253px;
+    margin: 0 auto;
+ }
+
+  .offer .offercards .offerbox h4{
+    font-size: 24px;
+    font-weight: 600;
+    color: #F54748;
+   
+  }
+    .offer .offercards .offerbox p{
+        font-size: 16px;
+        font-weight: 400;
+        color: #191919;
+        width: 200px;
+        
+    }
+    .rasmlarbn{
+        display: flex;
+        align-items: center;
+        
+    }
+    .rasmlarbn p{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+     .rasmlarbn p span{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+     }
+      .rasmlarbn p span i{
+        color: #FFB800;
+      }
+    .rasmlarbn img{
+        width: 74px;
+        height: 38px;
+    }
+    .Order{
+        width: 120px;
+        height: 30px;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight: 400;
+        border: none;
+        color: white;
+        background-color: #F54748;
+    }
+    .servise .container{
+        display: flex;
+        align-items: center;
+       justify-content: space-between;
+        height: 800px;
+        gap: 30px;
+    }
+    .servise_left{
+        width: 45%;
+    }
+    .servise_left img{
+        width: 100%;
+    }
+    .online{
+        display: block;
+        align-items: center;
+    }
+    .bookin{
+        display: block;
+        align-items: center;
+
+    }
+    .servise_right{
+        width: 45%;
+    }
+    .servise_right h1{
+        font-size: 48px;
+        font-weight: 700;
+        color: #000000;
+        line-height: 100%;
+        margin-bottom: 10px;
+    }
+     .servise_right h1 .qizil{
+     color: #F54748;
+     }
+      .servise_right h1 .sariq{
+        color: #FFB800;
+      }
+       .servise_right p{
+        font-size: 18px;
+        font-weight: 400;
+        color: #191919;
+        margin-bottom: 10px;
+       }
+       .multiplesevise{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+       }
+       .multiplesevise p{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+       }
+       .aboutus{
+        width: 114px;
+        height: 45px;
+        background-color: red;
+        border-radius: 20px;
+        border: none;
+        color: white;
+        font-size: 18px;
+        font-weight: 400;
+       }
+
+.love .container{
+    padding: 10px 0px;
+}
+.love h1{
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    color: #191919;
+    width: 600px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.love h1 .qizil{
+    color: #F54748;
+}
+ .love h1 .sariq{
+    color: #FDC55E;
+ }
+ .lovebtns{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+ }
+ .lovebtns button{
+    width: 90px;
+    height: 44px;
+    color: #19191983;
+    border-radius: 20px;
+ }
+.lovebtns button:nth-child(1){
+    width: 98px;
+    background-color: #F54748;
+    color: #FFFFFF;
+    border: none;
+}
+.lovebtns button:nth-child(2){
+    width: 120px;
+
+}
+.lovebtns button:nth-child(5){
+    width: 112px;
+}
+.lovebtns button:nth-child(7){
+    width: 110px;
+}
+.llovecards{
+     padding: 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.loveboxs{
+text-align: center;
+border-radius: 30px;
+width: 22%;
+margin: 20px 0px;
+height: 500px;
+background: linear-gradient(179.69deg, rgba(255, 255, 255, 0) -31.53%, #F54748 303.75%);
+}
+.addtwoitems{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.addtwoitems p{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 5px;
+
+}
+.addtwoitems p i{
+color: #FFB800;}
+.loveboxs h4{
+    font-size: 24px;
+    font-weight: 600;
+    color: #F54748;
+    margin-bottom: 20px;
+}
+.loveboxs p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #191919;
+    width: 240px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}
+.order{
+width: 131px;
+height: 45px;
+background-color: #F54748;
+color: #FFFFFF;
+font-size: 18px;
+font-weight: 400;
+border-radius: 20px;
+border: none;
+}
+.downlanding .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #fdc55e76 73.18%);
+
+}
+.downlandleft{
+    width: 45%;
+}
+.downlandleft h1{
+    font-size: 48px;
+    font-weight: 700;
+    color: #000000;
+    width: 650px;
+    margin-bottom: 40px;
+}
+.downlandleft h1 .qizil{
+    color: #F54748;
+}
+.downlandleft h1 .sariq{
+    color: #FDC55E;
+}
+.downlandleft p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #191919;
+    margin-bottom: 20px;
+}
+.downland_img{
+    width: 45%;
+}
+.downland_img img{
+    width: 100%;
+}
+.btnsdownland{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+.btnsdownland .android{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+    background-color: #000000;
+    color: #FFFFFF;
+    width: 180px;
+    border: 0.2px solid #FFFFFF
+}
+.btnsdownland .android i{
+    font-size: 32px;
+    font-weight: 500;
+    color: rgba(0, 255, 255, 0.933);
+}
+.btnsdownland .android .inline{
+    display: block;
+    text-align: start;
+    align-items: center;
+    padding-top: 15px;
+    color: #FFFFFF;
+}
+.btnsdownland .android .inline p{
+    color: #FFFFFF;
+}
+.iphone{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 200px;
+    text-align: start;
+    border-radius: 20px;
+    height: 75px;
+    color: #FFFFFF;
+    background-color: #0C0D10;
+}
+.iphone i{
+    font-size: 32px;
+    font-weight: 500;
+}
+.iphone  .inlines{
+     display: block;
+    text-align: start;
+    align-items: center;
+    
+    color: #FFFFFF;
+}
+.iphone  .inlines .tepas{
+    padding-top: 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+.iphone  .inlines .pass{
+    margin-top: -20px;
+    color: #FFFFFF;
+    font-size: 32px;
+}
+footer .container{
+   display: flex;
+   padding: 30px 0px;
+  justify-content: space-between; /* X o‘qi bo‘yicha */
+  align-items: flex-start;     /* Y o‘qi bo‘yicha */
+  gap: 20px;
+}
+.Foodhut {
+height: 168px;
+width: 325px;
+
+}
+.Foodhut h1{
+    color: #F54748;
+  font-weight: 600;
+    font-size: 32px;
+}
+.Foodhut p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #191919;
+    line-height: 120%;
+    margin-bottom: 20px;
+}
+.inkineboxs{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.Foodhut i{
+    width: 20px;
+    height: 17px;
+    color: #FDC55E;
+}
+.Aboutus h1{
+    color: #F54748;
+  font-weight: 600;
+    font-size: 32px;
+}
+.Aboutus h3{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #191919;
+}
+.Company h1{
+    color: #F54748;
+  font-weight: 600;
+    font-size: 32px;
+}
+.Company h3{
+    font-size: 18px;
+    font-weight: 400;
+    color: #1D1D1F;
+    margin-bottom: 10px;
+}
+.greatins h1{
+    color: #F54748;
+  font-weight: 600;
+    font-size: 32px;
+}
+.greatins{
+    width: 380px;
+    height: 195px;
+
+}
+.greatins p{
+    font-size: 18px;
+    font-weight: 400;
+    margin: 20px 0px;
+}
+.great{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+.great input{
+    width: 205px;
+ height: 50px;
+ background-color: #1919194a;
+ border-radius: 20px;
+ padding-left: 10px;
+ border: none;
+}
+.great button{
+    width: 118px;
+ height: 50px;
+ background-color: #F54748;
+ border-radius: 20px;
+ color: #FFFFFF;
+ padding-left: 10px;
+ border: none;
+}
+.below{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #1D1D1F;
+    margin-bottom: 30px;
+}
+
+
+@media (max-width:700px) {
+    .links{display: none;}
+    .btns .none{
+        display: none;
+    }
+    .displaynone{
+        display: inline;
+        width: 36px;
+        height: 24px;
+    }
+    nav .container{
+        padding: 5px 10px;
+    }
+    .hero .container{
+        flex-direction: column-reverse;
+    }
+    .hero_right{
+        width: 90%;
+    }
+    .hero_left{
+        width:  90%;
+    }
+    .hero_left .message{
+        width: 90%;
+    }
+    .serch{
+        width: 90%;
+        margin-bottom: 10px;
+    }
+    .herobtns{
+        margin-bottom: 10px;
+        width: 90%;
+    }
+    .offer .container h1 {
+        width: 313px;
+        margin: 0 auto;
+    }
+    .offer p{
+        width: 90%;
+    }
+    .offercards {
+        flex-wrap: wrap;
+    }
+    .offer .offercards .offerbox{
+        width: 70%;
+    }
+    .servise .container{
+     flex-direction: column;
+      height: 1000px;
+    }
+    .servise_left img {
+        height: 400px;
+    }
+    .servise_left{
+        width: 90%;
+    }
+    .servise_right{
+        width: 90%;
+        
+        height: 600px;
+    }
+    .love .container{
+        width: 90%;
+       
+    }
+    .multiplesevise {
+        flex-direction: column;
+        text-align: left;
+       justify-content: start;
+       gap: 10px;
+       align-items: start;
+       height: 235px;
+       
+    }
+    .aboutus{
+        margin-bottom: 50px;
+    }
+    .love h1{
+        width: 90%;
+    }
+    .lovebtns{
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        overflow: hidden;
+
+    }
+    button:nth-child(1){
+        width: 110px;
+    }
+    .lovebtns button{
+        width: 110px;
+    }
+    .llovecards {
+        display: block;
+        align-items: center;
+
+    }
+    .loveboxs {
+        width: 90%;
+        margin: 0 auto;
+        margin-bottom: 40px;
+    }
+    .downlanding .container{
+        flex-direction: column-reverse;
+        background-color: none;
+    }
+    .downland_img{
+        width: 90%;
+    }
+    .downlandleft{
+        width: 90%;
+    }
+    .downlandleft h1{
+        width: 90%;
+        text-align: center;
+    } 
+    .btnsdownland {
+        width: 90%;
+    }
+    .iphone{
+        width: 47%;
+    }
+    .btnsdownland .android{
+        width: 47%;
+    }
+    .iphone .inlines .pass{
+        font-size: 24px;
+        font-weight: 500;
+    }
+    footer .container{
+        display: block;
+        align-items: center;
+        text-align: start ;
+        width: 90%;
+    }
+    .searching {
+        width: 50px;
+    }
+    .inkineboxs{
+        gap: 50px;
+        margin-bottom: 20px;
+    }
+    .greatins p{
+        width: 90%;
+    }
+    .greatins{
+        width: 90%;
+    }
+    .great{
+        width: 90%;
+    }
+}
